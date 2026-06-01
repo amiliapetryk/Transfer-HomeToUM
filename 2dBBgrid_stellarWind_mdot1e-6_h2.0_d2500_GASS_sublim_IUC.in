@@ -1,0 +1,17 @@
+blackbody 30000 vary
+grid list "temp.gridlist" linear sequential
+luminosity 36 vary
+grid list "lum.gridlist" sequential
+radius 14.174931593528447
+stop radius 19.99
+sphere
+abundances ISM no grains
+grains GASS function sublimation
+dlaw table
+continue 14.174931593528443 6.1269618239978305
+continue 19.64618728973106 -4.815549568407403
+continue 19.646190595492143 0.3010299956639812
+continue 20 0.3010299956639812
+end fo dlaw
+iterate until convergence
+save overview "2dBBgrid_stellarWind_h2.0_d2500_GASS_sublim_IUC.ovr" last

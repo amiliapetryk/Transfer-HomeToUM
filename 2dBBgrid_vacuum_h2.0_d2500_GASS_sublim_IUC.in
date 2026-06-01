@@ -1,0 +1,12 @@
+blackbody 30000 vary
+grid list "temp.gridlist" linear sequential
+luminosity 36 vary
+grid list "lum.gridlist" sequential
+radius 19.646190595492143
+stop radius 19.99
+sphere
+abundances ISM no grains
+grains GASS function sublimation
+hden 2.0 linear
+iterate until convergence
+save overview "2dBBgrid_vacuum_h2.0_d2500_GASS_sublim_IUC.ovr" last
